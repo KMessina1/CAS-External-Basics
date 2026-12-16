@@ -2,9 +2,10 @@
      File: DetailLines.swift
    Author: Kevin Messina
   Created: 9/8/25
- Modified: 09/05/2026 05:31 AM EDT
-  Version: 15
-   Source: CODEX: (GPT-5) 🤖AI Code a portion or all of this code.
+ Modified: 12/16/2026 04:57 PM EST
+  Version: 16
+   Source: Claude Code: (Opus 5.5) 🤖AI Code a portion or all of this code.
+           CODEX: (GPT-5) 🤖AI Code a portion or all of this code.
 
 ©2026 Creative App Solutions, LLC. - All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------
@@ -148,7 +149,8 @@ public struct DetailLine {
                         Spacer()
                     }
                     
-                    Text(pluralWord.isEmpty ?title : "^[\( value ) \( pluralWord )](inflect: true) \(title)")
+                    // Inflection markdown only renders from a LocalizedStringKey literal; a String ternary displays it raw.
+                    (pluralWord.isEmpty ?Text(verbatim: title) :Text("^[\( value ) \( pluralWord )](inflect: true) \(title)"))
                         .font(.system(size: fontSize))
                         .foregroundStyle(CT.darkest)
                         .bold()
