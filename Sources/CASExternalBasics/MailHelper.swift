@@ -2,9 +2,9 @@
      File: MailHelper.swift
    Author: Kevin Messina
   Created: 9/29/20
- Modified: 08/21/2026 05:38 PM EDT
-  Version: 5
-   Source: CODEX: (GPT-5) 🤖AI Code a portion or all of this code.
+ Modified: 11/19/2026 04:43 PM EST
+  Version: 6
+   Source: CODEX: (GPT-6.2 (Sol)) 🤖AI Code a portion or all of this code.
  
 ©2026 Creative App Solutions, LLC. - All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------
@@ -94,7 +94,7 @@ public class MailHelper: NSObject, MFMailComposeViewControllerDelegate {
             switch self {
             case .nativeCompose: return " Mail"
             case .thirdPartyDefault: return "Third Party"
-            case .unavailable: return "Unavailalbe"
+            case .unavailable: return "Unavailable"
             }
         }
     }
