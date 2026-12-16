@@ -17,7 +17,7 @@ import SwiftUI
 // MARK: - *** FUNCTIONS ***
 public extension String {
     // MARK: Format Strings to Address
-    public func formatAsAddress(
+    func formatAsAddress(
         address1:String,
         address2:String,
         city:String,
@@ -276,7 +276,7 @@ public class Jurisdictions {
                 public static let Louisiana:JS = JS(name:"Louisiana",code:"LA",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let Maine:JS = JS(name:"Maine",code:"ME",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let Maryland:JS = JS(name:"Maryland",code:"MD",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
-                public static let Massachusettes:JS = JS(name:"Massachusettes",code:"MA",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
+                public static let Massachusetts:JS = JS(name:"Massachusetts",code:"MA",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let Michigan:JS = JS(name:"Michigan",code:"MI",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let Minnesota:JS = JS(name:"Minnesota",code:"MN",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let Mississippi:JS = JS(name:"Mississippi",code:"MS",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
@@ -308,7 +308,7 @@ public class Jurisdictions {
                 public static let Wyoming:JS = JS(name:"Wyoming",code:"WY",country:"United States",type:.state,region:.country,flagImgName:"United States",currency:"US Dollar",currencyCode:"USD",currencySymbol:"$")
                 public static let all:[JS] = [
                     Alabama,Arizona,Arkansas,California,Colorado,Connecticut,Delaware,Florida,Georgia,Idaho,
-                    Illinois,Indiana,Iowa,Kansas,Kentucky,Louisiana,Maine,Maryland,Massachusettes,Michigan,
+                    Illinois,Indiana,Iowa,Kansas,Kentucky,Louisiana,Maine,Maryland,Massachusetts,Michigan,
                     Minnesota,Mississippi,Missouri,Montana,Nebraska,Nevada,NewHampshire,NewJersey,NewMexico,
                     NewYork,NorthCarolina,NorthDakota,Ohio,Oklahoma,Oregon,Pennsylvania,RhodeIsland,SouthCarolina,
                     SouthDakota,Tennessee,Texas,Utah,Vermont,Virginia,Washington,WestVirginia,Wisconsin,Wyoming
